@@ -1,8 +1,8 @@
 {
   "id": "otov-activity-macro",
   "title": "OTOV Activity Macro",
-  "description": "Adds a per-activity macro assignment button to D&D 5e Activity sheets and executes the assigned world Macro when that Activity is used.",
-  "version": "1.0.0",
+  "description": "Restores per-Activity World Macro assignment and execution for D&D 5e 5.5.x on Foundry VTT 14.",
+  "version": "1.0.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14"

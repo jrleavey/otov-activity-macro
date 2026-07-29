@@ -1,17 +1,18 @@
 {
-  "OTOVAM": {
-    "ButtonTitle": "Activity Macro",
-    "DialogTitle": "Activity Macro: {name}",
-    "MacroLabel": "Macro",
-    "NoMacro": "No macro assigned",
-    "Save": "Save",
-    "Clear": "Clear",
-    "Cancel": "Cancel",
-    "Saved": "Assigned macro \"{macro}\" to activity \"{activity}\".",
-    "Cleared": "Cleared the macro assigned to activity \"{activity}\".",
-    "MissingItem": "OTOV Activity Macro could not find the parent Item.",
-    "MissingMacro": "The macro assigned to \"{activity}\" no longer exists or is not accessible.",
-    "NoPermission": "You do not have permission to edit this Item.",
-    "ExecutionError": "The macro assigned to \"{activity}\" produced an error. Check the console for details."
-  }
+  "OTOVAM.ButtonTitle": "Assign Activity Macro",
+  "OTOVAM.ButtonAssigned": "Activity Macro Assigned",
+  "OTOVAM.DialogTitle": "Macro for {name}",
+  "OTOVAM.DialogHint": "The selected World Macro runs after this Activity is used.",
+  "OTOVAM.MacroLabel": "World Macro",
+  "OTOVAM.NoMacro": "None",
+  "OTOVAM.Save": "Save",
+  "OTOVAM.Clear": "Clear",
+  "OTOVAM.Cancel": "Cancel",
+  "OTOVAM.Saved": "Assigned {macro} to {activity}.",
+  "OTOVAM.Cleared": "Cleared the macro assigned to {activity}.",
+  "OTOVAM.MissingItem": "Could not find the Item that owns this Activity.",
+  "OTOVAM.NoPermission": "You do not have permission to configure this Item.",
+  "OTOVAM.MissingMacro": "The macro assigned to {activity} no longer exists.",
+  "OTOVAM.NoMacroPermission": "You do not have permission to execute {macro}.",
+  "OTOVAM.ExecutionError": "The macro assigned to {activity} produced an error. See the console for details."
 }
